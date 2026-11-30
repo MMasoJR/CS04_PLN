@@ -1,0 +1,36 @@
+MANUAL TÉCNICO — MOTOR ELÉTRICO MTR-005
+Fabricante: WEG (exemplo fictício para fins acadêmicos)
+Modelo: W22 IE3 Premium — 15 kW
+
+1. Especificações Gerais
+Potência nominal: 15 kW.
+Tensão nominal: 380V trifásico.
+Corrente nominal: 29A.
+Rotação nominal: 1760 rpm.
+Fator de serviço: 1.15 (suporta até 15% de sobrecarga momentânea).
+
+2. Procedimento de Manutenção Preventiva
+A cada 500 horas, verificar lubrificação dos rolamentos.
+A cada 2000 horas, substituir óleo lubrificante.
+Semestralmente, realizar medição de resistência de isolamento e teste de
+continuidade dos enrolamentos.
+Anualmente, realizar limpeza completa das aletas de refrigeração e revisão
+geral dos terminais de conexão.
+
+3. Troubleshooting — Variação de Corrente
+Variação de corrente de até 5% acima da nominal, sem outros sintomas
+associados (vibração, temperatura, ruído), é considerada dentro da faixa
+operacional normal e não requer intervenção imediata — apenas monitoramento.
+Variação superior a 15% sustentada por mais de 1 hora requer verificação de
+carga acoplada e qualidade da rede de alimentação.
+
+4. Troubleshooting — Desbalanceamento entre Fases
+Diferença de corrente entre fases superior a 10% indica possível problema na
+rede de alimentação (queda de tensão em uma fase) ou conexão solta nos
+terminais do motor. Verificar torque de aperto dos terminais antes de
+qualquer outra ação.
+
+5. Procedimento de Partida
+O motor deve atingir a rotação nominal em até 3 segundos após a partida direta.
+Tempo de partida superior a 5 segundos pode indicar sobrecarga mecânica ou
+problema no sistema de partida (contator, relé térmico).

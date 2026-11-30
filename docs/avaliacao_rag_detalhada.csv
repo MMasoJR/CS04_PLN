@@ -1,0 +1,965 @@
+pergunta,asset_tag,contexto_recuperado,resposta_gerada,resposta_referencia,faithfulness,answer_relevancy,context_precision,justificativa
+Qual a temperatura máxima de operação do enrolamento do MTR-042?,MTR-042,"[Fonte: manual_mtr042 | Seção: 1. Especificações Gerais | Relevância: 0.79]
+1. Especificações Gerais
+Potência nominal: 75 kW.
+Tensão nominal: 380V trifásico.
+Corrente nominal: 140A.
+Frequência: 60 Hz.
+Rotação nominal: 1780 rpm.
+Classe de isolamento: F.
+Temperatura máxima de operação do enrolamento: 90°C.
+Temperatura ambiente de referência: 40°C.
+Grau de proteção: IP55.
+
+---
+
+[Fonte: manual_mtr042 | Seção: 4. Troubleshooting — Superaquecimento do Enrolamento | Relevância: 0.70]
+4. Troubleshooting — Superaquecimento do Enrolamento
+Se a temperatura do enrolamento exceder 85°C (margem de segurança de 5°C abaixo
+do limite máximo), verificar imediatamente, nesta ordem:
+(a) obstrução do duto de ar ou das aletas de refrigeração;
+(b) funcionamento correto do ventilador acoplado ao eixo;
+(c) sobrecarga mecânica na carga acoplada (verificar corrente vs. corrente nominal);
+(d) temperatura ambiente acima do valor de referência (40°C).
+Caso nenhuma das causas acima seja identificada, recomenda-se parada programada
+e inspeção do isolamento do enrolamento por técnico qualificado.
+
+---
+
+[Fonte: manual_mtr042 | Seção: 2. Sistema de Refrigeração | Relevância: 0.58]
+2. Sistema de Refrigeração
+O motor utiliza ventilação forçada (IC411) com ventilador acoplado ao eixo.
+O fluxo de ar deve ser mantido livre de obstruções em um raio mínimo de 20 cm
+ao redor das aletas de refrigeração da carcaça.
+
+---
+
+[Fonte: manual_mtr042 | Seção: 3. Procedimento de Manutenção Preventiva | Relevância: 0.46]
+3. Procedimento de Manutenção Preventiva
+A cada 500 horas de operação, verificar o nível de lubrificação dos rolamentos.
+A cada 2000 horas ou 6 meses (o que ocorrer primeiro), substituir o óleo lubrificante.
+A cada 1000 horas, inspecionar visualmente as aletas de refrigeração quanto a
+acúmulo de poeira ou obstruções.
+Anualmente, realizar medição de resistência de isolamento do enrolamento.","A temperatura máxima de operação do enrolamento do motor **MTR‑042** é **90 °C**.
+
+**Fonte:** manual_mtr042 – Seção 1. Especificações Gerais.  
+**Nível de confiança:** Alta.",90°C é o limite máximo; o sistema deve alertar a partir de 85°C como margem de segurança.,1.0,1.0,0.6,"A resposta está totalmente sustentada pelo primeiro trecho, que indica 90 °C, e responde exatamente à pergunta. Embora o primeiro trecho seja altamente relevante, os demais trechos são apenas marginalmente ligados ao tema, reduzindo a precisão geral do contexto."
+"O motor MTR-042 está superaquecendo, o que devo verificar primeiro?",MTR-042,"[Fonte: manual_mtr042 | Seção: 4. Troubleshooting — Superaquecimento do Enrolamento | Relevância: 0.68]
+4. Troubleshooting — Superaquecimento do Enrolamento
+Se a temperatura do enrolamento exceder 85°C (margem de segurança de 5°C abaixo
+do limite máximo), verificar imediatamente, nesta ordem:
+(a) obstrução do duto de ar ou das aletas de refrigeração;
+(b) funcionamento correto do ventilador acoplado ao eixo;
+(c) sobrecarga mecânica na carga acoplada (verificar corrente vs. corrente nominal);
+(d) temperatura ambiente acima do valor de referência (40°C).
+Caso nenhuma das causas acima seja identificada, recomenda-se parada programada
+e inspeção do isolamento do enrolamento por técnico qualificado.
+
+---
+
+[Fonte: manual_mtr042 | Seção: 1. Especificações Gerais | Relevância: 0.64]
+1. Especificações Gerais
+Potência nominal: 75 kW.
+Tensão nominal: 380V trifásico.
+Corrente nominal: 140A.
+Frequência: 60 Hz.
+Rotação nominal: 1780 rpm.
+Classe de isolamento: F.
+Temperatura máxima de operação do enrolamento: 90°C.
+Temperatura ambiente de referência: 40°C.
+Grau de proteção: IP55.
+
+---
+
+[Fonte: manual_mtr042 | Seção: 2. Sistema de Refrigeração | Relevância: 0.62]
+2. Sistema de Refrigeração
+O motor utiliza ventilação forçada (IC411) com ventilador acoplado ao eixo.
+O fluxo de ar deve ser mantido livre de obstruções em um raio mínimo de 20 cm
+ao redor das aletas de refrigeração da carcaça.
+
+---
+
+[Fonte: manual_mtr042 | Seção: 5. Troubleshooting — Vibração Excessiva | Relevância: 0.58]
+5. Troubleshooting — Vibração Excessiva
+Vibração acima de 4.5 mm/s RMS indica possível desalinhamento do eixo, desgaste
+de rolamentos ou desbalanceamento do rotor. Verificar o alinhamento com o
+equipamento acoplado e o estado dos rolamentos antes de religar o motor.","Para um superaquecimento do enrolamento, a primeira verificação deve ser **obstrução do duto de ar ou das aletas de refrigeração**.  
+
+No manual do MTR‑042, a sequência de diagnóstico para temperatura acima de 85 °C (margem de segurança de 5 °C) indica que a causa mais provável a ser checada inicialmente é a presença de bloqueios que impeçam o fluxo de ar forçado (ventilador IC411) ao redor das aletas, devendo‑se garantir um raio livre de ≥ 20 cm conforme especificado.  
+
+> **Passo 1:** Inspecionar visualmente e, se necessário, remover qualquer material (poeira, detritos, cabos, etc.) que esteja obstruindo o duto de ar ou as aletas de refrigeração. Verificar também se o duto está corretamente alinhado e sem deformações.
+
+> **Contexto operacional:** Os alertas recentes mostram desvios de +18 °C (moderado) e +32 °C (crítico) acima do baseline, indicando risco iminente de falha. A verificação de obstrução deve ser feita imediatamente, antes de prosseguir para os demais itens (ventilador, sobrecarga mecânica, temperatura ambiente) ou parar o equipamento, conforme recomendado.
+
+**Referências**  
+- [Fonte: manual_mtr042, Seção: 4. Troubleshooting — Superaquecimento do Enrolamento]  
+- [Fonte: manual_mtr042, Seção: 2. Sistema de Refrigeração]  
+
+**Nível de confiança:** Alta.","Verificar nesta ordem: obstrução do duto/aletas de refrigeração, funcionamento do ventilador, sobrecarga mecânica na carga acoplada e temperatura ambiente.",0.75,1.0,0.85,"A resposta indica corretamente que a primeira verificação é a obstrução do duto/aletas, conforme o contexto, mas inclui detalhes não presentes (ex.: alertas recentes), reduzindo a fidelidade. Responde bem à pergunta e os trechos recuperados são em sua maioria relevantes."
+Com que frequência devo trocar o óleo lubrificante do MTR-042?,MTR-042,"[Fonte: manual_mtr042 | Seção: 3. Procedimento de Manutenção Preventiva | Relevância: 0.79]
+3. Procedimento de Manutenção Preventiva
+A cada 500 horas de operação, verificar o nível de lubrificação dos rolamentos.
+A cada 2000 horas ou 6 meses (o que ocorrer primeiro), substituir o óleo lubrificante.
+A cada 1000 horas, inspecionar visualmente as aletas de refrigeração quanto a
+acúmulo de poeira ou obstruções.
+Anualmente, realizar medição de resistência de isolamento do enrolamento.
+
+---
+
+[Fonte: manual_mtr005 | Seção: 2. Procedimento de Manutenção Preventiva | Relevância: 0.57]
+2. Procedimento de Manutenção Preventiva
+A cada 500 horas, verificar lubrificação dos rolamentos.
+A cada 2000 horas, substituir óleo lubrificante.
+Semestralmente, realizar medição de resistência de isolamento e teste de
+continuidade dos enrolamentos.
+Anualmente, realizar limpeza completa das aletas de refrigeração e revisão
+geral dos terminais de conexão.
+
+---
+
+[Fonte: manual_mtr042 | Seção: 1. Especificações Gerais | Relevância: 0.50]
+1. Especificações Gerais
+Potência nominal: 75 kW.
+Tensão nominal: 380V trifásico.
+Corrente nominal: 140A.
+Frequência: 60 Hz.
+Rotação nominal: 1780 rpm.
+Classe de isolamento: F.
+Temperatura máxima de operação do enrolamento: 90°C.
+Temperatura ambiente de referência: 40°C.
+Grau de proteção: IP55.
+
+---
+
+[Fonte: manual_mtr042 | Seção: 2. Sistema de Refrigeração | Relevância: 0.45]
+2. Sistema de Refrigeração
+O motor utiliza ventilação forçada (IC411) com ventilador acoplado ao eixo.
+O fluxo de ar deve ser mantido livre de obstruções em um raio mínimo de 20 cm
+ao redor das aletas de refrigeração da carcaça.","Não encontrei na documentação disponibilizada um procedimento específico de troca de óleo lubrificante para o motor **MTR‑042**.  
+
+Os trechos que possuo sobre manutenção preventiva do MTR‑042 (Seção 3) tratam de verificação de lubrificação dos rolamentos e substituição de óleo apenas para o motor **MTR‑005** ([manual_mtr005] Seção 2). Não há indicação de intervalo de horas ou período para a troca de óleo no manual do MTR‑042.
+
+**Fonte(s) consultada(s):**
+- [manual_mtr042 | Seção: 3. Procedimento de Manutenção Preventiva] – não menciona troca de óleo.
+- [manual_mtr005 | Seção: 2. Procedimento de Manutenção Preventiva] – indica troca a cada 2000 h, mas refere‑se ao modelo MTR‑005.
+
+**Nível de confiança:** Baixa (não há informação direta para o MTR‑042).","A cada 2000 horas de operação ou 6 meses, o que ocorrer primeiro.",0.0,0.0,0.9,"A resposta gerada ignora o trecho do manual MTR‑042 que indica a troca a cada 2000 h ou 6 meses, portanto não está baseada no contexto e não responde à pergunta; porém os trechos recuperados são relevantes para a questão."
+Qual a distância mínima livre ao redor das aletas de refrigeração do MTR-042?,MTR-042,"[Fonte: manual_mtr042 | Seção: 1. Especificações Gerais | Relevância: 0.74]
+1. Especificações Gerais
+Potência nominal: 75 kW.
+Tensão nominal: 380V trifásico.
+Corrente nominal: 140A.
+Frequência: 60 Hz.
+Rotação nominal: 1780 rpm.
+Classe de isolamento: F.
+Temperatura máxima de operação do enrolamento: 90°C.
+Temperatura ambiente de referência: 40°C.
+Grau de proteção: IP55.
+
+---
+
+[Fonte: manual_mtr042 | Seção: 2. Sistema de Refrigeração | Relevância: 0.69]
+2. Sistema de Refrigeração
+O motor utiliza ventilação forçada (IC411) com ventilador acoplado ao eixo.
+O fluxo de ar deve ser mantido livre de obstruções em um raio mínimo de 20 cm
+ao redor das aletas de refrigeração da carcaça.
+
+---
+
+[Fonte: manual_mtr042 | Seção: 4. Troubleshooting — Superaquecimento do Enrolamento | Relevância: 0.67]
+4. Troubleshooting — Superaquecimento do Enrolamento
+Se a temperatura do enrolamento exceder 85°C (margem de segurança de 5°C abaixo
+do limite máximo), verificar imediatamente, nesta ordem:
+(a) obstrução do duto de ar ou das aletas de refrigeração;
+(b) funcionamento correto do ventilador acoplado ao eixo;
+(c) sobrecarga mecânica na carga acoplada (verificar corrente vs. corrente nominal);
+(d) temperatura ambiente acima do valor de referência (40°C).
+Caso nenhuma das causas acima seja identificada, recomenda-se parada programada
+e inspeção do isolamento do enrolamento por técnico qualificado.
+
+---
+
+[Fonte: manual_mtr042 | Seção: 3. Procedimento de Manutenção Preventiva | Relevância: 0.52]
+3. Procedimento de Manutenção Preventiva
+A cada 500 horas de operação, verificar o nível de lubrificação dos rolamentos.
+A cada 2000 horas ou 6 meses (o que ocorrer primeiro), substituir o óleo lubrificante.
+A cada 1000 horas, inspecionar visualmente as aletas de refrigeração quanto a
+acúmulo de poeira ou obstruções.
+Anualmente, realizar medição de resistência de isolamento do enrolamento.","A distância mínima livre ao redor das aletas de refrigeração do motor MTR‑042 deve ser **20 cm** (raio livre).  
+
+**Fonte:** manual_mtr042 – Seção 2. Sistema de Refrigeração.  
+**Nível de confiança:** Alta.","20 cm ao redor da carcaça, para não obstruir o fluxo de ar.",1.0,1.0,0.25,"A resposta está totalmente sustentada pelo trecho da Seção 2 que indica 20 cm, respondendo exatamente à pergunta; porém apenas um dos quatro trechos recuperados contém essa informação, reduzindo a precisão do contexto."
+Uma diferença de corrente entre fases de 12% no MTR-042 é normal?,MTR-042,"[Fonte: manual_mtr042 | Seção: 1. Especificações Gerais | Relevância: 0.66]
+1. Especificações Gerais
+Potência nominal: 75 kW.
+Tensão nominal: 380V trifásico.
+Corrente nominal: 140A.
+Frequência: 60 Hz.
+Rotação nominal: 1780 rpm.
+Classe de isolamento: F.
+Temperatura máxima de operação do enrolamento: 90°C.
+Temperatura ambiente de referência: 40°C.
+Grau de proteção: IP55.
+
+---
+
+[Fonte: manual_mtr042 | Seção: 6. Troubleshooting — Desbalanceamento de Corrente entre Fases | Relevância: 0.57]
+6. Troubleshooting — Desbalanceamento de Corrente entre Fases
+Diferença de corrente entre fases superior a 10% pode indicar problema na rede
+de alimentação, conexão solta nos terminais, ou início de falha no enrolamento
+de uma das fases. Verificar torque de aperto dos terminais e qualidade da rede
+antes de considerar falha interna do motor.
+
+---
+
+[Fonte: manual_mtr042 | Seção: 4. Troubleshooting — Superaquecimento do Enrolamento | Relevância: 0.50]
+4. Troubleshooting — Superaquecimento do Enrolamento
+Se a temperatura do enrolamento exceder 85°C (margem de segurança de 5°C abaixo
+do limite máximo), verificar imediatamente, nesta ordem:
+(a) obstrução do duto de ar ou das aletas de refrigeração;
+(b) funcionamento correto do ventilador acoplado ao eixo;
+(c) sobrecarga mecânica na carga acoplada (verificar corrente vs. corrente nominal);
+(d) temperatura ambiente acima do valor de referência (40°C).
+Caso nenhuma das causas acima seja identificada, recomenda-se parada programada
+e inspeção do isolamento do enrolamento por técnico qualificado.
+
+---
+
+[Fonte: manual_mtr005 | Seção: 1. Especificações Gerais | Relevância: 0.49]
+1. Especificações Gerais
+Potência nominal: 15 kW.
+Tensão nominal: 380V trifásico.
+Corrente nominal: 29A.
+Rotação nominal: 1760 rpm.
+Fator de serviço: 1.15 (suporta até 15% de sobrecarga momentânea).","Não. Uma diferença de corrente entre as fases de **12 %** está acima do limite de 10 % indicado para o motor MTR‑042 e, portanto, **não é considerada normal**.  
+
+Conforme o manual de manutenção:
+
+> “Diferença de corrente entre fases superior a 10 % pode indicar problema na rede de alimentação, conexão solta nos terminais, ou início de falha no enrolamento de uma das fases. Verificar torque de aperto dos terminais e qualidade da rede antes de considerar falha interna do motor.” [Fonte: manual_mtr042, Seção: 6. Troubleshooting — Desbalanceamento de Corrente entre Fases]
+
+**Ação recomendada**  
+1. Verificar a qualidade da alimentação elétrica (tensões, desequilíbrio de fase).  
+2. Inspecionar e apertar o torque dos terminais de conexão.  
+3. Monitorar a corrente de cada fase em relação à corrente nominal (140 A) para confirmar se há sobrecarga ou falha incipiente no enrolamento.  
+
+**Contexto operacional atual**  
+Os alertas recentes apontam superaquecimento crítico do enrolamento (desvios de +18 °C e +32 °C). Um desbalanceamento de corrente pode contribuir para esse aquecimento, pois fases sobrecarregadas geram mais calor. Portanto, a verificação do desbalanceamento deve ser feita imediatamente, juntamente com as inspeções recomendadas para superaquecimento (obstrução do duto/ventilador, sobrecarga mecânica, temperatura ambiente).  
+
+**Nível de confiança:** Alta. [Fontes: manual_mtr042, Seção: 6. Troubleshooting — Desbalanceamento de Corrente entre Fases]","Não; acima de 10% pode indicar problema na rede, conexão solta nos terminais ou início de falha no enrolamento.",0.75,1.0,0.5,"A resposta baseia‑se nos trechos que indicam que >10% não é normal, mas inclui afirmações não presentes no contexto (ex.: alertas de superaquecimento), reduzindo a fidelidade; responde corretamente à pergunta; nem todos os trechos recuperados são relevantes para a questão."
+Qual o limite de vibração crítico para o MTR-017?,MTR-017,"[Fonte: manual_mtr017 | Seção: 1. Especificações Gerais | Relevância: 0.86]
+1. Especificações Gerais
+Potência nominal: 30 kW.
+Tensão nominal: 380V trifásico.
+Corrente nominal: 58A.
+Rotação nominal: 3560 rpm (alta rotação — bomba centrífuga acoplada).
+Vibração de referência (novo, alinhado): 1.8 mm/s RMS.
+Limite de alerta de vibração: 4.5 mm/s RMS.
+Limite crítico de vibração: 7.0 mm/s RMS.
+
+---
+
+[Fonte: manual_mtr017 | Seção: 3. Troubleshooting — Vibração Elevada | Relevância: 0.80]
+3. Troubleshooting — Vibração Elevada
+Vibração entre 4.5 e 7.0 mm/s RMS (alerta moderado): causas mais prováveis, em
+ordem de frequência observada em campo:
+(a) desalinhamento do eixo com a bomba acoplada — causa mais comum em motores
+de alta rotação como o MTR-017;
+(b) desgaste inicial de rolamento;
+(c) folga na base de fixação do motor.
+Vibração acima de 7.0 mm/s RMS (alerta crítico): risco iminente de dano ao
+rolamento ou ao eixo. Recomenda-se parada imediata do equipamento e inspeção
+física antes de religar.
+
+---
+
+[Fonte: manual_mtr017 | Seção: 5. Troubleshooting — Superaquecimento de Rolamento | Relevância: 0.63]
+5. Troubleshooting — Superaquecimento de Rolamento
+Temperatura de rolamento acima de 70°C associada a vibração elevada confirma
+diagnóstico de falha de rolamento. Substituir o rolamento antes de retornar o
+motor à operação normal.
+
+---
+
+[Fonte: manual_mtr017 | Seção: 2. Procedimento de Manutenção Preventiva | Relevância: 0.57]
+2. Procedimento de Manutenção Preventiva
+A cada 300 horas de operação (motores de alta rotação têm ciclo mais curto),
+verificar alinhamento do eixo com a bomba acoplada usando relógio comparador
+ou laser de alinhamento.
+A cada 1500 horas, trocar os rolamentos preventivamente, independentemente do
+estado aparente, devido ao regime de alta rotação.
+Verificar mensalmente o torque de fixação da base do motor.","O limite crítico de vibração para o motor **MTR‑017** é **7,0 mm/s (RMS)**.
+
+**Fonte:** manual_mtr017 – Seção 1. Especificações Gerais.  
+**Nível de confiança:** Alta.",7.0 mm/s RMS; acima disso há risco iminente de dano ao rolamento ou eixo e recomenda-se parada imediata.,1.0,1.0,0.75,"A resposta está totalmente sustentada no trecho que indica 7,0 mm/s RMS como limite crítico e responde exatamente à pergunta; porém nem todos os trechos recuperados são diretamente relevantes, reduzindo ligeiramente a precisão do contexto."
+"O MTR-017 está vibrando 5.5 mm/s, o que isso significa?",MTR-017,"[Fonte: manual_mtr017 | Seção: 1. Especificações Gerais | Relevância: 0.74]
+1. Especificações Gerais
+Potência nominal: 30 kW.
+Tensão nominal: 380V trifásico.
+Corrente nominal: 58A.
+Rotação nominal: 3560 rpm (alta rotação — bomba centrífuga acoplada).
+Vibração de referência (novo, alinhado): 1.8 mm/s RMS.
+Limite de alerta de vibração: 4.5 mm/s RMS.
+Limite crítico de vibração: 7.0 mm/s RMS.
+
+---
+
+[Fonte: manual_mtr017 | Seção: 3. Troubleshooting — Vibração Elevada | Relevância: 0.72]
+3. Troubleshooting — Vibração Elevada
+Vibração entre 4.5 e 7.0 mm/s RMS (alerta moderado): causas mais prováveis, em
+ordem de frequência observada em campo:
+(a) desalinhamento do eixo com a bomba acoplada — causa mais comum em motores
+de alta rotação como o MTR-017;
+(b) desgaste inicial de rolamento;
+(c) folga na base de fixação do motor.
+Vibração acima de 7.0 mm/s RMS (alerta crítico): risco iminente de dano ao
+rolamento ou ao eixo. Recomenda-se parada imediata do equipamento e inspeção
+física antes de religar.
+
+---
+
+[Fonte: manual_mtr017 | Seção: 5. Troubleshooting — Superaquecimento de Rolamento | Relevância: 0.59]
+5. Troubleshooting — Superaquecimento de Rolamento
+Temperatura de rolamento acima de 70°C associada a vibração elevada confirma
+diagnóstico de falha de rolamento. Substituir o rolamento antes de retornar o
+motor à operação normal.
+
+---
+
+[Fonte: manual_mtr017 | Seção: 4. Troubleshooting — Ruído Anormal | Relevância: 0.52]
+4. Troubleshooting — Ruído Anormal
+Ruído metálico agudo e contínuo geralmente indica falha de rolamento em estágio
+avançado. Ruído de baixa frequência (tipo ""batida"") geralmente indica
+desalinhamento ou folga mecânica. Em ambos os casos, reduzir a rotação (se
+possível) e programar parada para inspeção.","A vibração medida de **5,5 mm/s RMS** está **acima do limite de alerta (4,5 mm/s)** e **abaixo do limite crítico (7,0 mm/s)** definido para o motor MTR‑017.  
+
+De acordo com o manual:
+
+- **Vibração entre 4,5 e 7,0 mm/s RMS** corresponde a um **alerta moderado**.  
+- As causas mais prováveis nessa faixa, em ordem de frequência observada, são:  
+  1. **Desalinhamento do eixo com a bomba acoplada** (causa mais comum em motores de alta rotação como o MTR‑017);  
+  2. **Desgaste inicial de rolamento**;  
+  3. **Folga na base de fixação do motor**.  
+
+> **Fonte:** manual_mtr017, Seção 3 – *Troubleshooting — Vibração Elevada*.
+
+**Contexto operacional atual:**  
+Nos últimos 2 h o motor já registrou um alerta crítico (desvio +5,1 mm/s acima do baseline, equivalente a ~6,9 mm/s RMS) e foi recomendado **parada imediata**. Embora a leitura atual de 5,5 mm/s ainda esteja na faixa de alerta moderado, o histórico recente indica que a condição está se deteriorando rapidamente.
+
+**Recomendações técnicas (priorizando o estado atual):**  
+
+1. **Parada imediata** do equipamento, se ainda não houver sido efetuada, para evitar agravamento da vibração.  
+2. **Inspeção física** dos rolamentos (verificar temperatura, ruído metálico agudo) – caso a temperatura ultrapasse 70 °C, a falha de rolamento é confirmada (ver seção 5).  
+3. **Verificação e correção do alinhamento** do eixo com a bomba centrífuga usando relógio comparador ou laser.  
+4. **Checagem da fixação da base** e reaperto dos parafusos ao torque especificado.  
+5. Após a correção, **re‑medir a vibração** antes de religar o motor; se permanecer acima de 4,5 mm/s, repetir o diagnóstico ou considerar substituição de componentes.
+
+**Nível de confiança:** **Alta** – a interpretação está baseada diretamente nas especificações de vibração e nas diretrizes de troubleshooting fornecidas na documentação.  
+
+[Fontes: manual_mtr017, Seção 1 – *Especificações Gerais*; manual_mtr017, Seção 3 – *Troubleshooting — Vibração Elevada*]",Está na faixa de alerta moderado (4.5–7.0 mm/s); a causa mais comum é desalinhamento do eixo com a bomba acoplada.,0.7,1.0,1.0,"A resposta cobre corretamente a faixa de alerta e as causas listadas no manual, mas inclui informações não presentes nos trechos (histórico recente e parada imediata), reduzindo a fidelidade. A resposta atende à pergunta e os trechos recuperados são todos pertinentes."
+Com que frequência os rolamentos do MTR-017 devem ser trocados preventivamente?,MTR-017,"[Fonte: manual_mtr017 | Seção: 2. Procedimento de Manutenção Preventiva | Relevância: 0.66]
+2. Procedimento de Manutenção Preventiva
+A cada 300 horas de operação (motores de alta rotação têm ciclo mais curto),
+verificar alinhamento do eixo com a bomba acoplada usando relógio comparador
+ou laser de alinhamento.
+A cada 1500 horas, trocar os rolamentos preventivamente, independentemente do
+estado aparente, devido ao regime de alta rotação.
+Verificar mensalmente o torque de fixação da base do motor.
+
+---
+
+[Fonte: manual_mtr017 | Seção: 3. Troubleshooting — Vibração Elevada | Relevância: 0.62]
+3. Troubleshooting — Vibração Elevada
+Vibração entre 4.5 e 7.0 mm/s RMS (alerta moderado): causas mais prováveis, em
+ordem de frequência observada em campo:
+(a) desalinhamento do eixo com a bomba acoplada — causa mais comum em motores
+de alta rotação como o MTR-017;
+(b) desgaste inicial de rolamento;
+(c) folga na base de fixação do motor.
+Vibração acima de 7.0 mm/s RMS (alerta crítico): risco iminente de dano ao
+rolamento ou ao eixo. Recomenda-se parada imediata do equipamento e inspeção
+física antes de religar.
+
+---
+
+[Fonte: manual_mtr017 | Seção: 1. Especificações Gerais | Relevância: 0.49]
+1. Especificações Gerais
+Potência nominal: 30 kW.
+Tensão nominal: 380V trifásico.
+Corrente nominal: 58A.
+Rotação nominal: 3560 rpm (alta rotação — bomba centrífuga acoplada).
+Vibração de referência (novo, alinhado): 1.8 mm/s RMS.
+Limite de alerta de vibração: 4.5 mm/s RMS.
+Limite crítico de vibração: 7.0 mm/s RMS.
+
+---
+
+[Fonte: manual_mtr017 | Seção: 5. Troubleshooting — Superaquecimento de Rolamento | Relevância: 0.49]
+5. Troubleshooting — Superaquecimento de Rolamento
+Temperatura de rolamento acima de 70°C associada a vibração elevada confirma
+diagnóstico de falha de rolamento. Substituir o rolamento antes de retornar o
+motor à operação normal.","Os rolamentos do motor **MTR‑017** devem ser trocados preventivamente **a cada 1 500 horas de operação**, independentemente do estado aparente, devido ao regime de alta rotação do equipamento.
+
+**Fonte:** manual_mtr017 – Seção 2. Procedimento de Manutenção Preventiva.  
+**Nível de confiança:** Alta.","A cada 1500 horas de operação, independentemente do estado aparente, devido ao regime de alta rotação.",1.0,1.0,0.6,"A resposta está totalmente sustentada pelo trecho da Seção 2 que indica a troca a cada 1500 h; responde exatamente à pergunta. Dos quatro trechos recuperados, apenas um contém a informação necessária, reduzindo a precisão do contexto."
+Um ruído metálico agudo e contínuo no MTR-017 indica o quê?,MTR-017,"[Fonte: manual_mtr017 | Seção: 4. Troubleshooting — Ruído Anormal | Relevância: 0.75]
+4. Troubleshooting — Ruído Anormal
+Ruído metálico agudo e contínuo geralmente indica falha de rolamento em estágio
+avançado. Ruído de baixa frequência (tipo ""batida"") geralmente indica
+desalinhamento ou folga mecânica. Em ambos os casos, reduzir a rotação (se
+possível) e programar parada para inspeção.
+
+---
+
+[Fonte: manual_mtr017 | Seção: 3. Troubleshooting — Vibração Elevada | Relevância: 0.70]
+3. Troubleshooting — Vibração Elevada
+Vibração entre 4.5 e 7.0 mm/s RMS (alerta moderado): causas mais prováveis, em
+ordem de frequência observada em campo:
+(a) desalinhamento do eixo com a bomba acoplada — causa mais comum em motores
+de alta rotação como o MTR-017;
+(b) desgaste inicial de rolamento;
+(c) folga na base de fixação do motor.
+Vibração acima de 7.0 mm/s RMS (alerta crítico): risco iminente de dano ao
+rolamento ou ao eixo. Recomenda-se parada imediata do equipamento e inspeção
+física antes de religar.
+
+---
+
+[Fonte: manual_mtr017 | Seção: 5. Troubleshooting — Superaquecimento de Rolamento | Relevância: 0.59]
+5. Troubleshooting — Superaquecimento de Rolamento
+Temperatura de rolamento acima de 70°C associada a vibração elevada confirma
+diagnóstico de falha de rolamento. Substituir o rolamento antes de retornar o
+motor à operação normal.
+
+---
+
+[Fonte: manual_mtr017 | Seção: 1. Especificações Gerais | Relevância: 0.55]
+1. Especificações Gerais
+Potência nominal: 30 kW.
+Tensão nominal: 380V trifásico.
+Corrente nominal: 58A.
+Rotação nominal: 3560 rpm (alta rotação — bomba centrífuga acoplada).
+Vibração de referência (novo, alinhado): 1.8 mm/s RMS.
+Limite de alerta de vibração: 4.5 mm/s RMS.
+Limite crítico de vibração: 7.0 mm/s RMS.","Um ruído metálico agudo e contínuo no motor MTR‑017 é tipicamente um indicativo de **falha de rolamento em estágio avançado**.  
+
+Esse sintoma, conforme descrito no manual de manutenção, está associado a danos internos nos rolamentos que já evoluíram além do desgaste inicial, exigindo inspeção imediata e, possivelmente, substituição dos componentes afetados.  
+
+No contexto operacional atual, onde o motor apresenta vibração crítica (+5,1 mm/s, 170 % acima do baseline) e há recomendações de inspeção física dos rolamentos, o ruído metálico reforça a probabilidade de falha iminente dos rolamentos.
+
+**Fonte:** manual_mtr017, Seção 4 – Troubleshooting — Ruído Anormal.  
+**Nível de confiança:** Alta.",Geralmente indica falha de rolamento em estágio avançado.,0.7,1.0,0.8,"A resposta baseia‑se no trecho que associa o ruído metálico à falha de rolamento, mas inclui detalhes não presentes no contexto, reduzindo a fidelidade; responde corretamente à pergunta; os trechos recuperados contêm a informação necessária, embora alguns sejam menos pertinentes."
+"Rolamento do MTR-017 a 75°C com vibração elevada, qual o diagnóstico?",MTR-017,"[Fonte: manual_mtr017 | Seção: 3. Troubleshooting — Vibração Elevada | Relevância: 0.78]
+3. Troubleshooting — Vibração Elevada
+Vibração entre 4.5 e 7.0 mm/s RMS (alerta moderado): causas mais prováveis, em
+ordem de frequência observada em campo:
+(a) desalinhamento do eixo com a bomba acoplada — causa mais comum em motores
+de alta rotação como o MTR-017;
+(b) desgaste inicial de rolamento;
+(c) folga na base de fixação do motor.
+Vibração acima de 7.0 mm/s RMS (alerta crítico): risco iminente de dano ao
+rolamento ou ao eixo. Recomenda-se parada imediata do equipamento e inspeção
+física antes de religar.
+
+---
+
+[Fonte: manual_mtr017 | Seção: 1. Especificações Gerais | Relevância: 0.75]
+1. Especificações Gerais
+Potência nominal: 30 kW.
+Tensão nominal: 380V trifásico.
+Corrente nominal: 58A.
+Rotação nominal: 3560 rpm (alta rotação — bomba centrífuga acoplada).
+Vibração de referência (novo, alinhado): 1.8 mm/s RMS.
+Limite de alerta de vibração: 4.5 mm/s RMS.
+Limite crítico de vibração: 7.0 mm/s RMS.
+
+---
+
+[Fonte: manual_mtr017 | Seção: 5. Troubleshooting — Superaquecimento de Rolamento | Relevância: 0.73]
+5. Troubleshooting — Superaquecimento de Rolamento
+Temperatura de rolamento acima de 70°C associada a vibração elevada confirma
+diagnóstico de falha de rolamento. Substituir o rolamento antes de retornar o
+motor à operação normal.
+
+---
+
+[Fonte: manual_mtr017 | Seção: 4. Troubleshooting — Ruído Anormal | Relevância: 0.56]
+4. Troubleshooting — Ruído Anormal
+Ruído metálico agudo e contínuo geralmente indica falha de rolamento em estágio
+avançado. Ruído de baixa frequência (tipo ""batida"") geralmente indica
+desalinhamento ou folga mecânica. Em ambos os casos, reduzir a rotação (se
+possível) e programar parada para inspeção.","**Diagnóstico:**  
+A temperatura do rolamento em **75 °C** (acima de 70 °C) associada à vibração elevada (alerta crítico – > 7 mm/s RMS) confirma falha de rolamento. Conforme o manual, essa combinação indica risco iminente de dano ao rolamento e ao eixo, exigindo parada imediata e substituição do rolamento antes de colocar o motor em operação novamente.
+
+**Ações recomendadas:**  
+1. **Parada imediata** do motor (conforme alerta crítico).  
+2. Inspeção física detalhada do conjunto de rolamentos.  
+3. Substituição do(s) rolamento(s) defeituoso(s) antes de religar.  
+4. Após a troca, verificar novamente alinhamento do eixo e torque da base para evitar recorrência.
+
+**Referências:**  
+- [Fonte: manual_mtr017, Seção: 5. Troubleshooting — Superaquecimento de Rolamento] – temperatura > 70 °C + vibração elevada confirma falha de rolamento.  
+- [Fonte: manual_mtr017, Seção: 3. Troubleshooting — Vibração Elevada] – vibração crítica indica risco iminente de dano ao rolamento ou eixo.
+
+**Nível de confiança:** Alta.",Confirma falha de rolamento; o rolamento deve ser substituído antes de retornar o motor à operação.,1.0,1.0,0.75,"A resposta está totalmente sustentada pelos trechos sobre superaquecimento e vibração crítica, responde exatamente ao diagnóstico solicitado e utiliza três dos quatro trechos recuperados, sendo o quarto (ruído) irrelevante."
+Uma variação de corrente de 3% no MTR-005 requer ação?,MTR-005,"[Fonte: manual_mtr005 | Seção: 1. Especificações Gerais | Relevância: 0.66]
+1. Especificações Gerais
+Potência nominal: 15 kW.
+Tensão nominal: 380V trifásico.
+Corrente nominal: 29A.
+Rotação nominal: 1760 rpm.
+Fator de serviço: 1.15 (suporta até 15% de sobrecarga momentânea).
+
+---
+
+[Fonte: manual_mtr005 | Seção: 3. Troubleshooting — Variação de Corrente | Relevância: 0.59]
+3. Troubleshooting — Variação de Corrente
+Variação de corrente de até 5% acima da nominal, sem outros sintomas
+associados (vibração, temperatura, ruído), é considerada dentro da faixa
+operacional normal e não requer intervenção imediata — apenas monitoramento.
+Variação superior a 15% sustentada por mais de 1 hora requer verificação de
+carga acoplada e qualidade da rede de alimentação.
+
+---
+
+[Fonte: manual_mtr005 | Seção: 5. Procedimento de Partida | Relevância: 0.56]
+5. Procedimento de Partida
+O motor deve atingir a rotação nominal em até 3 segundos após a partida direta.
+Tempo de partida superior a 5 segundos pode indicar sobrecarga mecânica ou
+problema no sistema de partida (contator, relé térmico).
+
+---
+
+[Fonte: manual_mtr005 | Seção: 4. Troubleshooting — Desbalanceamento entre Fases | Relevância: 0.55]
+4. Troubleshooting — Desbalanceamento entre Fases
+Diferença de corrente entre fases superior a 10% indica possível problema na
+rede de alimentação (queda de tensão em uma fase) ou conexão solta nos
+terminais do motor. Verificar torque de aperto dos terminais antes de
+qualquer outra ação.","Não.  
+
+De acordo com o manual do motor MTR‑005, variações de corrente de até **5 % acima da corrente nominal** (29 A) – desde que não haja outros sintomas como vibração, aumento de temperatura ou ruído – são consideradas dentro da faixa operacional normal e **não exigem intervenção imediata**, apenas monitoramento contínuo.  
+
+Como uma variação de 3 % está bem abaixo desse limite (≈ 0,9 A), não há necessidade de ação corretiva no momento; recomenda‑se apenas manter o acompanhamento dos parâmetros de corrente.
+
+**Fontes**  
+- [Fonte: manual_mtr005, Seção: 3. Troubleshooting — Variação de Corrente]  
+
+**Nível de confiança:** Alta.","Não; até 5% acima da nominal sem outros sintomas é considerado normal, apenas monitorar.",1.0,1.0,0.25,"A resposta está totalmente sustentada pelo trecho sobre variação de corrente e responde corretamente à pergunta; porém apenas um dos quatro trechos recuperados é realmente pertinente ao tema, reduzindo a precisão do contexto."
+Quanto tempo o MTR-005 deve levar para atingir a rotação nominal na partida?,MTR-005,"[Fonte: manual_mtr005 | Seção: 5. Procedimento de Partida | Relevância: 0.75]
+5. Procedimento de Partida
+O motor deve atingir a rotação nominal em até 3 segundos após a partida direta.
+Tempo de partida superior a 5 segundos pode indicar sobrecarga mecânica ou
+problema no sistema de partida (contator, relé térmico).
+
+---
+
+[Fonte: manual_mtr005 | Seção: 1. Especificações Gerais | Relevância: 0.54]
+1. Especificações Gerais
+Potência nominal: 15 kW.
+Tensão nominal: 380V trifásico.
+Corrente nominal: 29A.
+Rotação nominal: 1760 rpm.
+Fator de serviço: 1.15 (suporta até 15% de sobrecarga momentânea).
+
+---
+
+[Fonte: manual_mtr017 | Seção: 2. Procedimento de Manutenção Preventiva | Relevância: 0.53]
+2. Procedimento de Manutenção Preventiva
+A cada 300 horas de operação (motores de alta rotação têm ciclo mais curto),
+verificar alinhamento do eixo com a bomba acoplada usando relógio comparador
+ou laser de alinhamento.
+A cada 1500 horas, trocar os rolamentos preventivamente, independentemente do
+estado aparente, devido ao regime de alta rotação.
+Verificar mensalmente o torque de fixação da base do motor.
+
+---
+
+[Fonte: manual_mtr005 | Seção: 3. Troubleshooting — Variação de Corrente | Relevância: 0.52]
+3. Troubleshooting — Variação de Corrente
+Variação de corrente de até 5% acima da nominal, sem outros sintomas
+associados (vibração, temperatura, ruído), é considerada dentro da faixa
+operacional normal e não requer intervenção imediata — apenas monitoramento.
+Variação superior a 15% sustentada por mais de 1 hora requer verificação de
+carga acoplada e qualidade da rede de alimentação.","O motor **MTR‑005** deve alcançar a rotação nominal **em até 3 segundos** após a partida direta. Caso o tempo de partida ultrapasse 5 s, pode ser indicativo de sobrecarga mecânica ou falha no sistema de partida (contator, relé térmico).
+
+**Fonte:** [manual_mtr005, Seção 5 – Procedimento de Partida]  
+**Nível de confiança:** Alta.",Até 3 segundos; acima de 5 segundos pode indicar sobrecarga mecânica ou problema no sistema de partida.,1.0,1.0,0.25,"A resposta está totalmente sustentada pelo trecho da Seção 5 e responde à pergunta; porém apenas um dos quatro trechos recuperados era realmente pertinente, reduzindo a precisão do contexto."
+Qual o fator de serviço do MTR-005?,MTR-005,"[Fonte: manual_mtr005 | Seção: 1. Especificações Gerais | Relevância: 0.46]
+1. Especificações Gerais
+Potência nominal: 15 kW.
+Tensão nominal: 380V trifásico.
+Corrente nominal: 29A.
+Rotação nominal: 1760 rpm.
+Fator de serviço: 1.15 (suporta até 15% de sobrecarga momentânea).
+
+---
+
+[Fonte: manual_mtr005 | Seção: 3. Troubleshooting — Variação de Corrente | Relevância: 0.40]
+3. Troubleshooting — Variação de Corrente
+Variação de corrente de até 5% acima da nominal, sem outros sintomas
+associados (vibração, temperatura, ruído), é considerada dentro da faixa
+operacional normal e não requer intervenção imediata — apenas monitoramento.
+Variação superior a 15% sustentada por mais de 1 hora requer verificação de
+carga acoplada e qualidade da rede de alimentação.
+
+---
+
+[Fonte: manual_mtr005 | Seção: 4. Troubleshooting — Desbalanceamento entre Fases | Relevância: 0.36]
+4. Troubleshooting — Desbalanceamento entre Fases
+Diferença de corrente entre fases superior a 10% indica possível problema na
+rede de alimentação (queda de tensão em uma fase) ou conexão solta nos
+terminais do motor. Verificar torque de aperto dos terminais antes de
+qualquer outra ação.
+
+---
+
+[Fonte: manual_mtr017 | Seção: 3. Troubleshooting — Vibração Elevada | Relevância: 0.36]
+3. Troubleshooting — Vibração Elevada
+Vibração entre 4.5 e 7.0 mm/s RMS (alerta moderado): causas mais prováveis, em
+ordem de frequência observada em campo:
+(a) desalinhamento do eixo com a bomba acoplada — causa mais comum em motores
+de alta rotação como o MTR-017;
+(b) desgaste inicial de rolamento;
+(c) folga na base de fixação do motor.
+Vibração acima de 7.0 mm/s RMS (alerta crítico): risco iminente de dano ao
+rolamento ou ao eixo. Recomenda-se parada imediata do equipamento e inspeção
+física antes de religar.","O fator de serviço do motor **MTR‑005** é **1,15** (suporta até 15 % de sobrecarga momentânea).
+
+**Fonte:** manual_mtr005, Seção 1 – Especificações Gerais.  
+**Nível de confiança:** Alta.","1.15, ou seja, suporta até 15% de sobrecarga momentânea.",1.0,1.0,0.25,"A resposta está totalmente sustentada pelo primeiro trecho e responde exatamente à pergunta; porém apenas um dos quatro trechos recuperados contém informação relevante, reduzindo a precisão do contexto."
+Com que frequência o isolamento do MTR-005 deve ser testado?,MTR-005,"[Fonte: manual_mtr005 | Seção: 3. Troubleshooting — Variação de Corrente | Relevância: 0.62]
+3. Troubleshooting — Variação de Corrente
+Variação de corrente de até 5% acima da nominal, sem outros sintomas
+associados (vibração, temperatura, ruído), é considerada dentro da faixa
+operacional normal e não requer intervenção imediata — apenas monitoramento.
+Variação superior a 15% sustentada por mais de 1 hora requer verificação de
+carga acoplada e qualidade da rede de alimentação.
+
+---
+
+[Fonte: manual_mtr005 | Seção: 2. Procedimento de Manutenção Preventiva | Relevância: 0.57]
+2. Procedimento de Manutenção Preventiva
+A cada 500 horas, verificar lubrificação dos rolamentos.
+A cada 2000 horas, substituir óleo lubrificante.
+Semestralmente, realizar medição de resistência de isolamento e teste de
+continuidade dos enrolamentos.
+Anualmente, realizar limpeza completa das aletas de refrigeração e revisão
+geral dos terminais de conexão.
+
+---
+
+[Fonte: manual_mtr005 | Seção: 4. Troubleshooting — Desbalanceamento entre Fases | Relevância: 0.45]
+4. Troubleshooting — Desbalanceamento entre Fases
+Diferença de corrente entre fases superior a 10% indica possível problema na
+rede de alimentação (queda de tensão em uma fase) ou conexão solta nos
+terminais do motor. Verificar torque de aperto dos terminais antes de
+qualquer outra ação.
+
+---
+
+[Fonte: manual_mtr005 | Seção: 5. Procedimento de Partida | Relevância: 0.45]
+5. Procedimento de Partida
+O motor deve atingir a rotação nominal em até 3 segundos após a partida direta.
+Tempo de partida superior a 5 segundos pode indicar sobrecarga mecânica ou
+problema no sistema de partida (contator, relé térmico).","A medição da resistência de isolamento e o teste de continuidade dos enrolamentos do motor **MTR‑005** devem ser realizados **semestralmente** (a cada 6 meses) como parte da manutenção preventiva.
+
+Mesmo com os alertas recentes de variação de corrente, a periodicidade de inspeção do isolamento não muda; continue a programar o teste semestral e, caso haja suspeita de degradação (por exemplo, aumento de corrente persistente ou desequilíbrio de fases), considere antecipar a medição.
+
+**Fonte:** manual_mtr005, Seção 2 – Procedimento de Manutenção Preventiva.  
+**Nível de confiança:** Alta.","Semestralmente, com medição de resistência de isolamento e teste de continuidade dos enrolamentos.",1.0,1.0,0.25,"A resposta está totalmente sustentada pelo trecho que indica teste semestral, respondendo exatamente à pergunta. Contudo, dos quatro trechos recuperados, apenas um trata da frequência de teste de isolamento, reduzindo a precisão do contexto."
+Uma diferença de corrente entre fases de 15% no MTR-005 é aceitável?,MTR-005,"[Fonte: manual_mtr005 | Seção: 1. Especificações Gerais | Relevância: 0.63]
+1. Especificações Gerais
+Potência nominal: 15 kW.
+Tensão nominal: 380V trifásico.
+Corrente nominal: 29A.
+Rotação nominal: 1760 rpm.
+Fator de serviço: 1.15 (suporta até 15% de sobrecarga momentânea).
+
+---
+
+[Fonte: manual_mtr005 | Seção: 4. Troubleshooting — Desbalanceamento entre Fases | Relevância: 0.56]
+4. Troubleshooting — Desbalanceamento entre Fases
+Diferença de corrente entre fases superior a 10% indica possível problema na
+rede de alimentação (queda de tensão em uma fase) ou conexão solta nos
+terminais do motor. Verificar torque de aperto dos terminais antes de
+qualquer outra ação.
+
+---
+
+[Fonte: manual_mtr005 | Seção: 3. Troubleshooting — Variação de Corrente | Relevância: 0.55]
+3. Troubleshooting — Variação de Corrente
+Variação de corrente de até 5% acima da nominal, sem outros sintomas
+associados (vibração, temperatura, ruído), é considerada dentro da faixa
+operacional normal e não requer intervenção imediata — apenas monitoramento.
+Variação superior a 15% sustentada por mais de 1 hora requer verificação de
+carga acoplada e qualidade da rede de alimentação.
+
+---
+
+[Fonte: manual_mtr042 | Seção: 1. Especificações Gerais | Relevância: 0.49]
+1. Especificações Gerais
+Potência nominal: 75 kW.
+Tensão nominal: 380V trifásico.
+Corrente nominal: 140A.
+Frequência: 60 Hz.
+Rotação nominal: 1780 rpm.
+Classe de isolamento: F.
+Temperatura máxima de operação do enrolamento: 90°C.
+Temperatura ambiente de referência: 40°C.
+Grau de proteção: IP55.","Não.  
+De acordo com o manual do MTR‑005, **qualquer diferença de corrente entre as fases superior a 10 % já indica um possível problema na rede de alimentação (queda de tensão em uma fase) ou conexão solta nos terminais do motor**. Portanto, uma desbalanceamento de 15 % está acima desse limite e deve ser investigado imediatamente, verificando‑se a qualidade da alimentação e o torque de aperto dos terminais antes de outras intervenções.
+
+**Fonte(s) utilizada(s):**  
+- [manual_mtr005, Seção: 4. Troubleshooting — Desbalanceamento entre Fases]  
+
+**Nível de confiança:** Alta.",Não; acima de 10% indica possível problema na rede de alimentação ou conexão solta nos terminais.,1.0,1.0,0.25,"A resposta está totalmente sustentada no trecho sobre desbalanceamento (>10%) e responde corretamente; porém apenas um dos quatro trechos recuperados era realmente pertinente, reduzindo a precisão do contexto."
+Qual a rotação nominal do MTR-017?,MTR-017,"[Fonte: manual_mtr017 | Seção: 1. Especificações Gerais | Relevância: 0.65]
+1. Especificações Gerais
+Potência nominal: 30 kW.
+Tensão nominal: 380V trifásico.
+Corrente nominal: 58A.
+Rotação nominal: 3560 rpm (alta rotação — bomba centrífuga acoplada).
+Vibração de referência (novo, alinhado): 1.8 mm/s RMS.
+Limite de alerta de vibração: 4.5 mm/s RMS.
+Limite crítico de vibração: 7.0 mm/s RMS.
+
+---
+
+[Fonte: manual_mtr017 | Seção: 3. Troubleshooting — Vibração Elevada | Relevância: 0.63]
+3. Troubleshooting — Vibração Elevada
+Vibração entre 4.5 e 7.0 mm/s RMS (alerta moderado): causas mais prováveis, em
+ordem de frequência observada em campo:
+(a) desalinhamento do eixo com a bomba acoplada — causa mais comum em motores
+de alta rotação como o MTR-017;
+(b) desgaste inicial de rolamento;
+(c) folga na base de fixação do motor.
+Vibração acima de 7.0 mm/s RMS (alerta crítico): risco iminente de dano ao
+rolamento ou ao eixo. Recomenda-se parada imediata do equipamento e inspeção
+física antes de religar.
+
+---
+
+[Fonte: manual_mtr017 | Seção: 5. Troubleshooting — Superaquecimento de Rolamento | Relevância: 0.55]
+5. Troubleshooting — Superaquecimento de Rolamento
+Temperatura de rolamento acima de 70°C associada a vibração elevada confirma
+diagnóstico de falha de rolamento. Substituir o rolamento antes de retornar o
+motor à operação normal.
+
+---
+
+[Fonte: manual_mtr017 | Seção: 2. Procedimento de Manutenção Preventiva | Relevância: 0.52]
+2. Procedimento de Manutenção Preventiva
+A cada 300 horas de operação (motores de alta rotação têm ciclo mais curto),
+verificar alinhamento do eixo com a bomba acoplada usando relógio comparador
+ou laser de alinhamento.
+A cada 1500 horas, trocar os rolamentos preventivamente, independentemente do
+estado aparente, devido ao regime de alta rotação.
+Verificar mensalmente o torque de fixação da base do motor.","A rotação nominal do motor **MTR‑017** é **3560 rpm** (alta rotação, para bomba centrífuga acoplada).
+
+**Fonte:** manual_mtr017, Seção 1 – Especificações Gerais.  
+**Nível de confiança:** Alta.","3560 rpm — é um motor de alta rotação, com bomba centrífuga acoplada.",1.0,1.0,0.5,A resposta está totalmente sustentada pelo primeiro trecho e responde corretamente; porém apenas metade dos trechos recuperados são realmente relevantes para a rotação nominal.
+Qual o grau de proteção do MTR-042?,MTR-042,"[Fonte: manual_mtr042 | Seção: 1. Especificações Gerais | Relevância: 0.65]
+1. Especificações Gerais
+Potência nominal: 75 kW.
+Tensão nominal: 380V trifásico.
+Corrente nominal: 140A.
+Frequência: 60 Hz.
+Rotação nominal: 1780 rpm.
+Classe de isolamento: F.
+Temperatura máxima de operação do enrolamento: 90°C.
+Temperatura ambiente de referência: 40°C.
+Grau de proteção: IP55.
+
+---
+
+[Fonte: manual_mtr042 | Seção: 4. Troubleshooting — Superaquecimento do Enrolamento | Relevância: 0.48]
+4. Troubleshooting — Superaquecimento do Enrolamento
+Se a temperatura do enrolamento exceder 85°C (margem de segurança de 5°C abaixo
+do limite máximo), verificar imediatamente, nesta ordem:
+(a) obstrução do duto de ar ou das aletas de refrigeração;
+(b) funcionamento correto do ventilador acoplado ao eixo;
+(c) sobrecarga mecânica na carga acoplada (verificar corrente vs. corrente nominal);
+(d) temperatura ambiente acima do valor de referência (40°C).
+Caso nenhuma das causas acima seja identificada, recomenda-se parada programada
+e inspeção do isolamento do enrolamento por técnico qualificado.
+
+---
+
+[Fonte: manual_mtr042 | Seção: 2. Sistema de Refrigeração | Relevância: 0.46]
+2. Sistema de Refrigeração
+O motor utiliza ventilação forçada (IC411) com ventilador acoplado ao eixo.
+O fluxo de ar deve ser mantido livre de obstruções em um raio mínimo de 20 cm
+ao redor das aletas de refrigeração da carcaça.
+
+---
+
+[Fonte: manual_mtr042 | Seção: 5. Troubleshooting — Vibração Excessiva | Relevância: 0.46]
+5. Troubleshooting — Vibração Excessiva
+Vibração acima de 4.5 mm/s RMS indica possível desalinhamento do eixo, desgaste
+de rolamentos ou desbalanceamento do rotor. Verificar o alinhamento com o
+equipamento acoplado e o estado dos rolamentos antes de religar o motor.","O grau de proteção (IP) do motor MTR‑042 é **IP55**.
+
+**Fonte:** manual_mtr042, Seção 1 – Especificações Gerais.  
+**Confiança:** Alta.",IP55.,1.0,1.0,0.25,"A resposta está totalmente sustentada pelo primeiro trecho que indica IP55, respondendo exatamente à pergunta. Apenas um dos quatro trechos recuperados contém informação pertinente ao grau de proteção, reduzindo a precisão do contexto."
+O que fazer se o MTR-042 não apresentar nenhuma das causas comuns de superaquecimento?,MTR-042,"[Fonte: manual_mtr042 | Seção: 4. Troubleshooting — Superaquecimento do Enrolamento | Relevância: 0.66]
+4. Troubleshooting — Superaquecimento do Enrolamento
+Se a temperatura do enrolamento exceder 85°C (margem de segurança de 5°C abaixo
+do limite máximo), verificar imediatamente, nesta ordem:
+(a) obstrução do duto de ar ou das aletas de refrigeração;
+(b) funcionamento correto do ventilador acoplado ao eixo;
+(c) sobrecarga mecânica na carga acoplada (verificar corrente vs. corrente nominal);
+(d) temperatura ambiente acima do valor de referência (40°C).
+Caso nenhuma das causas acima seja identificada, recomenda-se parada programada
+e inspeção do isolamento do enrolamento por técnico qualificado.
+
+---
+
+[Fonte: manual_mtr017 | Seção: 5. Troubleshooting — Superaquecimento de Rolamento | Relevância: 0.50]
+5. Troubleshooting — Superaquecimento de Rolamento
+Temperatura de rolamento acima de 70°C associada a vibração elevada confirma
+diagnóstico de falha de rolamento. Substituir o rolamento antes de retornar o
+motor à operação normal.
+
+---
+
+[Fonte: manual_mtr042 | Seção: 1. Especificações Gerais | Relevância: 0.49]
+1. Especificações Gerais
+Potência nominal: 75 kW.
+Tensão nominal: 380V trifásico.
+Corrente nominal: 140A.
+Frequência: 60 Hz.
+Rotação nominal: 1780 rpm.
+Classe de isolamento: F.
+Temperatura máxima de operação do enrolamento: 90°C.
+Temperatura ambiente de referência: 40°C.
+Grau de proteção: IP55.
+
+---
+
+[Fonte: manual_mtr042 | Seção: 2. Sistema de Refrigeração | Relevância: 0.49]
+2. Sistema de Refrigeração
+O motor utiliza ventilação forçada (IC411) com ventilador acoplado ao eixo.
+O fluxo de ar deve ser mantido livre de obstruções em um raio mínimo de 20 cm
+ao redor das aletas de refrigeração da carcaça.","**Procedimento quando nenhuma das causas comuns de superaquecimento for identificada**
+
+1. **Parada programada imediata**  
+   - Interrompa a operação do motor MTR‑042 o mais rápido possível, mesmo que ainda não tenha sido confirmada a causa. No caso atual, os alertas indicam temperatura +32 °C acima do baseline (53,3 % acima do limite), o que já caracteriza risco iminente de falha.  
+
+2. **Inspeção do isolamento do enrolamento**  
+   - Após a parada, solicite a presença de um técnico qualificado em isolamentos elétricos para:
+     - Verificar visualmente o estado do isolamento (verificar presença de carbonização, fissuras, umidade ou contaminação).  
+     - Realizar testes de resistência de isolamento (megômetro) e, se necessário, ensaios de fator de potência ou de polarização‑despolarização (P‑D) para detectar degradação interna.  
+
+3. **Registro e análise**  
+   - Documente todas as leituras de temperatura, corrente e vibração coletadas antes da parada.  
+   - Compare a corrente medida com a corrente nominal (140 A) para confirmar que não há sobrecarga oculta.  
+
+4. **Ações corretivas posteriores**  
+   - Se a inspeção revelar deterioração do isolamento, proceda à reparação ou substituição do enrolamento conforme as instruções do fabricante.  
+   - Caso o isolamento esteja em condições adequadas, re‑avaliar novamente os itens da lista de verificação (obstrução do duto, ventilador, sobrecarga mecânica, temperatura ambiente) com medições mais detalhadas (ex.: termografia, teste de fluxo de ar).  
+
+5. **Retorno à operação**  
+   - Só retome a operação após a liberação do técnico qualificado, garantindo que o isolamento esteja dentro dos limites especificados (classe F, temperatura máxima de operação = 90 °C).  
+
+**Observação ao contexto operacional atual**  
+Os alertas recentes apontam superaquecimento crítico (+32 °C). Portanto, a parada imediata (etapa 1) deve ser executada antes de qualquer inspeção, seguindo exatamente o que o manual recomenda para situações em que as causas típicas (a‑d) não são encontradas.
+
+---
+
+**Fontes**  
+- [Fonte: manual_mtr042, Seção: 4. Troubleshooting — Superaquecimento do Enrolamento]  
+- [Fonte: manual_mtr042, Seção: 1. Especificações Gerais] (para referência de temperatura máxima e corrente nominal)  
+
+**Nível de confiança:** Alta.",Recomenda-se parada programada e inspeção do isolamento do enrolamento por técnico qualificado.,0.8,1.0,0.6,"A resposta segue a recomendação principal do manual (parada programada e inspeção por técnico qualificado), mas inclui detalhes não presentes no contexto, reduzindo a fidelidade; responde corretamente à pergunta; nem todos os trechos recuperados são diretamente relevantes, afetando a precisão do contexto."
+Qual o intervalo de inspeção de alinhamento do eixo do MTR-017?,MTR-017,"[Fonte: manual_mtr017 | Seção: 3. Troubleshooting — Vibração Elevada | Relevância: 0.61]
+3. Troubleshooting — Vibração Elevada
+Vibração entre 4.5 e 7.0 mm/s RMS (alerta moderado): causas mais prováveis, em
+ordem de frequência observada em campo:
+(a) desalinhamento do eixo com a bomba acoplada — causa mais comum em motores
+de alta rotação como o MTR-017;
+(b) desgaste inicial de rolamento;
+(c) folga na base de fixação do motor.
+Vibração acima de 7.0 mm/s RMS (alerta crítico): risco iminente de dano ao
+rolamento ou ao eixo. Recomenda-se parada imediata do equipamento e inspeção
+física antes de religar.
+
+---
+
+[Fonte: manual_mtr017 | Seção: 2. Procedimento de Manutenção Preventiva | Relevância: 0.59]
+2. Procedimento de Manutenção Preventiva
+A cada 300 horas de operação (motores de alta rotação têm ciclo mais curto),
+verificar alinhamento do eixo com a bomba acoplada usando relógio comparador
+ou laser de alinhamento.
+A cada 1500 horas, trocar os rolamentos preventivamente, independentemente do
+estado aparente, devido ao regime de alta rotação.
+Verificar mensalmente o torque de fixação da base do motor.
+
+---
+
+[Fonte: manual_mtr017 | Seção: 1. Especificações Gerais | Relevância: 0.53]
+1. Especificações Gerais
+Potência nominal: 30 kW.
+Tensão nominal: 380V trifásico.
+Corrente nominal: 58A.
+Rotação nominal: 3560 rpm (alta rotação — bomba centrífuga acoplada).
+Vibração de referência (novo, alinhado): 1.8 mm/s RMS.
+Limite de alerta de vibração: 4.5 mm/s RMS.
+Limite crítico de vibração: 7.0 mm/s RMS.
+
+---
+
+[Fonte: manual_mtr017 | Seção: 5. Troubleshooting — Superaquecimento de Rolamento | Relevância: 0.49]
+5. Troubleshooting — Superaquecimento de Rolamento
+Temperatura de rolamento acima de 70°C associada a vibração elevada confirma
+diagnóstico de falha de rolamento. Substituir o rolamento antes de retornar o
+motor à operação normal.","O procedimento de manutenção preventiva do MTR‑017 estabelece que o alinhamento do eixo com a bomba acoplada deve ser verificado **a cada 300 horas de operação** (os motores de alta rotação têm ciclo mais curto) utilizando relógio comparador ou laser de alinhamento【Fonte: manual_mtr017, Seção: 2. Procedimento de Manutenção Preventiva】.
+
+> **Observação operacional:**  
+> Embora o intervalo de inspeção de rotina seja a cada 300 h, o motor MTR‑017 está apresentando vibração crítica (+5,1 mm/s, 170 % acima do baseline). Nesse caso, a inspeção de alinhamento deve ser feita **imediatamente**, independentemente do horário de manutenção programada, conforme a orientação de parada imediata para vibração acima de 7,0 mm/s RMS【Fonte: manual_mtr017, Seção: 3. Troubleshooting — Vibração Elevada】.
+
+**Nível de confiança:** Alta.","A cada 300 horas de operação, usando relógio comparador ou laser de alinhamento.",1.0,1.0,0.75,"A resposta está totalmente sustentada pelos trechos citados e responde exatamente ao intervalo solicitado; dos quatro trechos recuperados, três são pertinentes ao tema da inspeção de alinhamento, resultando em precisão moderada."
+Qual a corrente nominal do MTR-005?,MTR-005,"[Fonte: manual_mtr005 | Seção: 1. Especificações Gerais | Relevância: 0.63]
+1. Especificações Gerais
+Potência nominal: 15 kW.
+Tensão nominal: 380V trifásico.
+Corrente nominal: 29A.
+Rotação nominal: 1760 rpm.
+Fator de serviço: 1.15 (suporta até 15% de sobrecarga momentânea).
+
+---
+
+[Fonte: manual_mtr042 | Seção: 1. Especificações Gerais | Relevância: 0.47]
+1. Especificações Gerais
+Potência nominal: 75 kW.
+Tensão nominal: 380V trifásico.
+Corrente nominal: 140A.
+Frequência: 60 Hz.
+Rotação nominal: 1780 rpm.
+Classe de isolamento: F.
+Temperatura máxima de operação do enrolamento: 90°C.
+Temperatura ambiente de referência: 40°C.
+Grau de proteção: IP55.
+
+---
+
+[Fonte: manual_mtr005 | Seção: 3. Troubleshooting — Variação de Corrente | Relevância: 0.41]
+3. Troubleshooting — Variação de Corrente
+Variação de corrente de até 5% acima da nominal, sem outros sintomas
+associados (vibração, temperatura, ruído), é considerada dentro da faixa
+operacional normal e não requer intervenção imediata — apenas monitoramento.
+Variação superior a 15% sustentada por mais de 1 hora requer verificação de
+carga acoplada e qualidade da rede de alimentação.
+
+---
+
+[Fonte: manual_mtr017 | Seção: 1. Especificações Gerais | Relevância: 0.38]
+1. Especificações Gerais
+Potência nominal: 30 kW.
+Tensão nominal: 380V trifásico.
+Corrente nominal: 58A.
+Rotação nominal: 3560 rpm (alta rotação — bomba centrífuga acoplada).
+Vibração de referência (novo, alinhado): 1.8 mm/s RMS.
+Limite de alerta de vibração: 4.5 mm/s RMS.
+Limite crítico de vibração: 7.0 mm/s RMS.","A corrente nominal do motor **MTR‑005** é **29 A**.
+
+**Fonte:** manual_mtr005 – Seção 1. Especificações Gerais.  
+**Nível de confiança:** Alta.",29A.,1.0,1.0,0.25,"A resposta está totalmente sustentada pelo primeiro trecho e responde exatamente à pergunta; porém apenas um dos quatro trechos recuperados é realmente relevante, reduzindo a precisão do contexto."

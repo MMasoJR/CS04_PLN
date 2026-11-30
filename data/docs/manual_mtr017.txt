@@ -1,0 +1,42 @@
+MANUAL TÉCNICO — MOTOR ELÉTRICO MTR-017
+Fabricante: WEG (exemplo fictício para fins acadêmicos)
+Modelo: W22 IE3 Premium — 30 kW
+
+1. Especificações Gerais
+Potência nominal: 30 kW.
+Tensão nominal: 380V trifásico.
+Corrente nominal: 58A.
+Rotação nominal: 3560 rpm (alta rotação — bomba centrífuga acoplada).
+Vibração de referência (novo, alinhado): 1.8 mm/s RMS.
+Limite de alerta de vibração: 4.5 mm/s RMS.
+Limite crítico de vibração: 7.0 mm/s RMS.
+
+2. Procedimento de Manutenção Preventiva
+A cada 300 horas de operação (motores de alta rotação têm ciclo mais curto),
+verificar alinhamento do eixo com a bomba acoplada usando relógio comparador
+ou laser de alinhamento.
+A cada 1500 horas, trocar os rolamentos preventivamente, independentemente do
+estado aparente, devido ao regime de alta rotação.
+Verificar mensalmente o torque de fixação da base do motor.
+
+3. Troubleshooting — Vibração Elevada
+Vibração entre 4.5 e 7.0 mm/s RMS (alerta moderado): causas mais prováveis, em
+ordem de frequência observada em campo:
+(a) desalinhamento do eixo com a bomba acoplada — causa mais comum em motores
+de alta rotação como o MTR-017;
+(b) desgaste inicial de rolamento;
+(c) folga na base de fixação do motor.
+Vibração acima de 7.0 mm/s RMS (alerta crítico): risco iminente de dano ao
+rolamento ou ao eixo. Recomenda-se parada imediata do equipamento e inspeção
+física antes de religar.
+
+4. Troubleshooting — Ruído Anormal
+Ruído metálico agudo e contínuo geralmente indica falha de rolamento em estágio
+avançado. Ruído de baixa frequência (tipo "batida") geralmente indica
+desalinhamento ou folga mecânica. Em ambos os casos, reduzir a rotação (se
+possível) e programar parada para inspeção.
+
+5. Troubleshooting — Superaquecimento de Rolamento
+Temperatura de rolamento acima de 70°C associada a vibração elevada confirma
+diagnóstico de falha de rolamento. Substituir o rolamento antes de retornar o
+motor à operação normal.

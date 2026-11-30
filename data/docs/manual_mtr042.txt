@@ -1,0 +1,47 @@
+MANUAL TÉCNICO — MOTOR ELÉTRICO MTR-042
+Fabricante: WEG (exemplo fictício para fins acadêmicos)
+Modelo: W22 IE3 Premium — 75 kW
+
+1. Especificações Gerais
+Potência nominal: 75 kW.
+Tensão nominal: 380V trifásico.
+Corrente nominal: 140A.
+Frequência: 60 Hz.
+Rotação nominal: 1780 rpm.
+Classe de isolamento: F.
+Temperatura máxima de operação do enrolamento: 90°C.
+Temperatura ambiente de referência: 40°C.
+Grau de proteção: IP55.
+
+2. Sistema de Refrigeração
+O motor utiliza ventilação forçada (IC411) com ventilador acoplado ao eixo.
+O fluxo de ar deve ser mantido livre de obstruções em um raio mínimo de 20 cm
+ao redor das aletas de refrigeração da carcaça.
+
+3. Procedimento de Manutenção Preventiva
+A cada 500 horas de operação, verificar o nível de lubrificação dos rolamentos.
+A cada 2000 horas ou 6 meses (o que ocorrer primeiro), substituir o óleo lubrificante.
+A cada 1000 horas, inspecionar visualmente as aletas de refrigeração quanto a
+acúmulo de poeira ou obstruções.
+Anualmente, realizar medição de resistência de isolamento do enrolamento.
+
+4. Troubleshooting — Superaquecimento do Enrolamento
+Se a temperatura do enrolamento exceder 85°C (margem de segurança de 5°C abaixo
+do limite máximo), verificar imediatamente, nesta ordem:
+(a) obstrução do duto de ar ou das aletas de refrigeração;
+(b) funcionamento correto do ventilador acoplado ao eixo;
+(c) sobrecarga mecânica na carga acoplada (verificar corrente vs. corrente nominal);
+(d) temperatura ambiente acima do valor de referência (40°C).
+Caso nenhuma das causas acima seja identificada, recomenda-se parada programada
+e inspeção do isolamento do enrolamento por técnico qualificado.
+
+5. Troubleshooting — Vibração Excessiva
+Vibração acima de 4.5 mm/s RMS indica possível desalinhamento do eixo, desgaste
+de rolamentos ou desbalanceamento do rotor. Verificar o alinhamento com o
+equipamento acoplado e o estado dos rolamentos antes de religar o motor.
+
+6. Troubleshooting — Desbalanceamento de Corrente entre Fases
+Diferença de corrente entre fases superior a 10% pode indicar problema na rede
+de alimentação, conexão solta nos terminais, ou início de falha no enrolamento
+de uma das fases. Verificar torque de aperto dos terminais e qualidade da rede
+antes de considerar falha interna do motor.
