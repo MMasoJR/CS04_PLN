@@ -54,7 +54,7 @@ CS04_PLN/
 
 ## Vídeo de Demonstração (YouTube — Não Listado)
 
-- Link: https://youtu.be/n-zvxKPUFXo
+- Link: https://youtu.be/TLCfVKgFxaY
 
 ## Como Executar no Google Colab
 
